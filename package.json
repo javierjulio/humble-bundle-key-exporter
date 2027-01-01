@@ -29,11 +29,11 @@
   ],
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-terser": "^1.0.2",
-    "eslint": "^10.16.0",
-    "globals": "^17.14.0",
-    "jsdom": "^31.0.1",
-    "rollup": "^4.68.9",
+    "@rollup/plugin-terser": "^1.1.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "rollup": "^5.2.1",
     "vitest": "^5.1.2"
   },
   "author": "Javier Julio (https://javierjulio.com/)",
